@@ -4,7 +4,7 @@
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.23.0",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1"
+		"wrangler": "^4.175.0"
 	},
 	"homepage": "https://github.com/xixu-me/gdrive-upload-robot",
 	"keywords": [
